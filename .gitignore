@@ -1,0 +1,26 @@
+# Pacote de assets Everyday Life: a licenca proibe publicar os arquivos soltos.
+EverydayLife_Complete_Collection_v2.3/
+EverydayLife_Complete_Collection_v2.3.zip
+the_darkness_hour/game/images/el/
+the_darkness_hour/game/gui/el/
+the_darkness_hour/game/audio/el/
+
+# SDK do Ren'Py (baixado de renpy.org)
+renpy-8.6.0-sdk/
+
+# Arquivos que o Ren'Py gera
+the_darkness_hour/game/saves/
+the_darkness_hour/game/cache/
+the_darkness_hour/game/**/*.rpyc
+the_darkness_hour/game/**/*.rpymc
+the_darkness_hour/game/**/*.bak
+the_darkness_hour/*.txt
+the_darkness_hour/dialogue.tab
+
+# Builds web e configuracao local da Vercel
+web_build/
+the-darkness-hour-web/
+.vercel/
+
+# Builds compactadas (contem os assets do pacote)
+*.zip
