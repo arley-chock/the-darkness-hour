@@ -1,15 +1,13 @@
 ## map.rpy
 ## Mapa clicavel de Harrison. Cada visita gasta um "bloco de tempo".
 ##
-##   call screen mapa(["escola", "doca", ...], visitados, blocos, ultimo="lanchonete")
+##   call screen mapa(["doca", ...], visitados, blocos, ultimo="lanchonete")
 ##   -> devolve o id do local escolhido
 
 init -10 python:
 
     ## Posicoes na tela (1920x1080), ancoradas na ponta de baixo do marcador.
     LOCAIS = {
-        "escola": {"nome": "Harrison High", "pos": (342, 207),
-                   "desc": "O ginásio fica aberto até tarde \"para práticas independentes\"."},
         "delegacia": {"nome": "Delegacia", "pos": (936, 262),
                       "desc": "Trinta policiais na folha, dois no turno da noite."},
         "capela": {"nome": "Capela Romana", "pos": (1413, 210),

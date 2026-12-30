@@ -201,14 +201,14 @@ label dia2_tarde:
 
 label dia2_mapa:
     $ musica("passeio")
-    call screen mapa(["videolocadora", "fliperama", "doca", "lanchonete", "escola"], visitas_dia2, blocos_dia2, ultimo="escola", titulo="Harrison — fim de tarde")
+    call screen mapa(["videolocadora", "fliperama", "doca", "lanchonete"], visitas_dia2, blocos_dia2, titulo="Harrison — fim de tarde")
     $ destino = _return
     $ visitas_dia2.append(destino)
-    if destino == "escola":
-        jump dia2_escola
     $ blocos_dia2 -= 1
     $ avancar_relogio(25)
     call expression "dia2_" + destino
+    if blocos_dia2 <= 0:
+        jump dia2_escola
     jump dia2_mapa
 
 label dia2_videolocadora:
